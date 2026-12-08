@@ -8,6 +8,7 @@ A minimalist desktop tracker that pulls live MTA arrival data for 116th St (Down
 
 - LilyGO TTGO T-Display
 - Miuzei 9g / SG90 micro servo
+- Some 3D printed parts
 
 ## Wiring
 
