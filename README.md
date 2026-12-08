@@ -2,7 +2,7 @@
 
 A minimalist desktop tracker that pulls live MTA arrival data for 116th St (Downtown) and pairs an ESP32 display with a physical countdown dial.
 
-<img width="800" height="1422" alt="S7fp00CAX9NL7NsC8EEHFKiKHk-ezgif com-video-to-gif-converter (1)" src="https://github.com/user-attachments/assets/f7d652d8-0196-456e-b875-23388854bfdb" />
+<img width="800" height="1422" alt="S7fp00CAX9NL7NsC8EEHFKiKHk-ezgif com-video-to-gif-converter (2)" src="https://github.com/user-attachments/assets/8d0435c4-5aca-4b0d-97c2-11eed4699464" />
 
 ## Hardware
 
@@ -19,5 +19,5 @@ A minimalist desktop tracker that pulls live MTA arrival data for 116th St (Down
 
 ## More Info & Credits
 
-- Full build log and process notes: [Blog Post](https://your-blog-post-url.com)
-- Inspired by [Matt Ognibene's MBTA tracker](https://www.youtube.com/).
+- Full build log and process notes: [Blog Post](https://yunte.studio/mta)
+- Inspired by [Matt Ognibene's MBTA tracker](https://www.youtube.com/watch?v=jHDNbvv6Rjo).
